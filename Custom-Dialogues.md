@@ -1,5 +1,7 @@
 The primary way I re-tell the story of the Pokemon games is through what I call Dialogues. Below I'll go through an example dialogue and display what is recommended to modify to change the displayed dialogue in Minecraft, for purposes such as translations.
 
+The main dialogue.mcfunction file stores the contents of the story that plays throughout the game. The file is located at Johto/data/functions/custom.
+
 This system requires two dummy scoreboards in Minecraft itself.
 /scoreboard objectives add DialogueTrigger dummy
 /scoreboard objectives add TalkTime dummy
@@ -7,7 +9,7 @@ This system requires two dummy scoreboards in Minecraft itself.
 
 DialogueTrigger is used as an event trigger by giving the player a specific number which then tells the function what dialogue to display. 
 
-TalkTime is a value that is added about 1.4 times per second on average, or the time a 1x2 hopper clock will refresh. This is intentionally ran through a hopper clock to reduce lag, as opposed to the repeating command block frequency of 20 ticks per second.
+TalkTime is a value that is added about ~1.4 times per second on average, or the time a 1x2 hopper clock will refresh. This is intentionally ran through a hopper clock to reduce lag, as opposed to the repeating command block frequency of 20 ticks per second.
 
 
 
